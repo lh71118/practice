@@ -1,0 +1,94 @@
+/* *{background-color: rgb(247, 115, 137);} */
+body{background-color: rgb(247, 115, 137);}
+*{font-family:'Courier New', Courier, monospace;}
+.header{color: white;
+justify-content: center;
+align-items: center;
+display: flex;
+}
+footer{
+    font-size: small;
+    margin:auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mega-container{
+    /* border:2px solid black; */
+    display: flex; 
+}
+.container{
+    background-color: rgb(250, 173, 186);
+    padding: 20px 10px 10px 10px;
+    max-width: 80%;
+    border-radius: 7px;
+    overflow: auto;
+}
+.cont {border: 2px solid rgb(255, 255, 255);
+    border-radius: 15px;
+    display: flex;
+    padding: 5px 10px 5px 10px;
+    background-color: rgb(248, 153, 169);
+    max-width: 70%;
+    overflow: auto;
+}
+.rintaro{border: 2px solid rgb(255, 255, 255);
+    border-radius: 15px;
+    display: flex;
+    padding: 5px 10px 5px 10px;
+    background-color: rgb(248, 153, 169);
+    max-width: 70%;
+    /* margin-left: auto;
+    justify-content: flex-end; */
+    margin-top: 10%;
+    float: right;
+    overflow: auto;
+}
+.waguri{
+    border: 2px solid pink;
+    border-radius: 10px;
+    height: 100px;
+    width: auto;
+    display: flex;
+    margin: 0 10px 0 0;
+}
+.rin{border: 2px solid pink;
+    border-radius: 10px;
+    height: 100px;
+    width: auto;
+    display: flex;
+    margin: 0 0 0  10px;
+
+}
+.text{
+    border: 2px solid pink;
+    background-color: rgb(245, 204, 211);
+    border-radius: 0 10px 10px 10px  ;
+}
+/* text paragraph */
+p{background-color: rgb(245, 204, 211);}
+
+/* links div */
+.links{
+    display: flex;
+    flex-direction: column;
+    max-width: fit-content;
+    max-height: fit-content;
+    margin:10px;
+    justify-content: center;
+    align-items: center;
+
+
+}
+@media (max-width:600px) {
+    .links{
+        /* justify-content: flex-end; */
+    }
+}
+
+a{
+    text-decoration: none;
+    font-style:italic;
+    color: black;
+    font-size: large;
+}
