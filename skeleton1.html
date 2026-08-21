@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{margin: 0;}
+        .header{
+            display: flex;
+            border: 2px solid black;
+            
+        }
+        .logo{display: flex;
+            border: 2px solid blue;}
+        .sub-header{border: 2px solid green;width:100%; }
+        .banner{display: flex; border: 2px solid red;}
+        .boxhead{display: flex; flex-direction: row; }
+        .headbox{border: 2px solid black; display: flex; flex: 25%; justify-content: center;}
+
+        /* body */
+        .main{display: flex; width: 100% ; flex-direction: row; border: 2px solid red;}
+        .side{flex: 0 0 20%; border: 2px solid green;}
+        .centre{flex: 0 0 60%; border: 2px solid green; }
+        
+        .blog{border: 2px solid black; margin: 4px;}
+        .blog1{border: 2px solid blue; margin: 2px;}
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo"><h3>here comes the logo</h3></div>
+        <div class="sub-header">
+            <div class="banner">
+                <h3>cool banner</h3>
+                
+            </div>
+            <div class="boxhead">
+                    <div class="headbox">1</div>
+                    <div class="headbox">2</div>
+                    <div class="headbox">3</div>
+                    <div class="headbox">4</div>
+            </div>
+        </div>
+    </div>
+    <div class="main">
+        <div class="side">
+            <div class="blog">
+                <h3>my blog</h3>
+                <div class="blog1"><h2>blog1</h2></div>
+                <div class="blog1"><h2>blog2</h2></div>
+            </div>
+        </div>
+        <div class="centre">
+            <div class="site-name">
+                <h1>Welcome to my website</h1>
+            </div>
+            <div class="about-website">
+                <h3>about me/ about site</h3>
+            </div>
+            <div class="categories">
+                <div class="category"></div>
+            </div>
+        </div>
+        <div class="side">right</div>
+    </div>
+</body>
+</html>
