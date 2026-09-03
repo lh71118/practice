@@ -1,0 +1,78 @@
+/* pics */
+.strawberry{
+    width:100%;
+    height: auto;
+    border-radius: 8px;
+}
+.bidoof {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 4px solid blue;
+
+}
+.links{
+    border: 2px solid black;
+    grid-column: 1/2;
+    display: flex;
+    flex-direction: column;
+    
+}
+a{
+    text-decoration: none;
+    margin: auto;
+    /* border: 2px solid black; */
+}
+.intro{
+    border: 2px solid burlywood;
+    grid-column: 2/3;
+    grid-row: 1/2;
+}
+.anything{
+    border: 2px solid blueviolet;
+
+}
+.footer{
+    grid-row: 10;
+    /* border: 2px solid white; */
+    grid-column: 5;    
+}
+
+.mega-container{
+
+    /* background-color: red; */
+    margin: 0;
+    /* padding: 10% 14% 10% 10%; */
+    /* height: 80vh; */
+    width: 100%;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows:1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    /* grid-template-columns: 10% 10% 10% 10% 10% 10% 10% 10% 10% 10% ;
+    grid-template-rows: 10% 10% 10% 10% 10% 10% 10% 10% 10% 10% ; */
+}
+.container{
+    grid-column: 2/10;
+    grid-row: 3/10;
+    z-index: 12;
+    border: 2px solid blue;
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: 1fr 1fr ;
+    padding: 10px;
+    gap: 5px;
+}
+.banner{
+    border: 5px solid pink;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    margin: auto;
+    /* padding: 1vh; */
+    overflow: none;
+    z-index: 29;
+    grid-column: 3/9;
+    grid-row: 1/3;
+}
